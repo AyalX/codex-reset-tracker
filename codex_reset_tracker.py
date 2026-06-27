@@ -235,7 +235,7 @@ def json_default(value):
 
 
 def print_report(rows, available_count, usage_rows, credits_remaining, plan, tz, warn_days, now):
-    print("Codex Rate Limit Reset Credits")
+    print("Codex Reset Tracker")
     if plan:
         print(f"Plan: {plan}")
     print(f"Available resets: {available_count}")

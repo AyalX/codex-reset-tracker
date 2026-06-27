@@ -12,21 +12,30 @@ Codex sometimes grants reset credits that quietly expire if you don't use them. 
 ## Example
 
 ```text
-Codex Rate Limit Reset Credits
+Codex Reset Tracker
 Plan: Pro
 Available resets: 3
-Usage credits: unlimited
+Usage credits: 0
 
 Usage remaining:
-- 5h: 95% remaining, resets 6:54 PM
-- Weekly: 79% remaining, resets Jul 2 6:54 PM
+- 5h: 89% remaining, resets 11:54 AM
+- Weekly: 78% remaining, resets Jul 2 7:41 AM
+- GPT-5.3-Codex-Spark 5h: 100% remaining, resets 3:26 PM
+- GPT-5.3-Codex-Spark Weekly: 98% remaining, resets Jul 1 8:43 AM
 
 Available reset credits:
-Hidden credits: redeemed 1
-1. Usage reset [available]
-   granted: 2026-06-27 09:15:00 IDT
-   expires: 2026-07-27 09:15:00 IDT
-   time left: 30.0 days
+1. Full reset (Weekly + 5 hr) [available]
+   granted: 2026-06-11 21:22:48 EDT
+   expires: 2026-07-11 21:22:48 EDT
+   time left: 14.5 days
+2. Full reset (Weekly + 5 hr) [available]
+   granted: 2026-06-17 20:30:44 EDT
+   expires: 2026-07-17 20:30:44 EDT
+   time left: 20.4 days
+3. Full reset (Weekly + 5 hr) [available]
+   granted: 2026-06-26 19:38:35 EDT
+   expires: 2026-07-26 19:38:35 EDT
+   time left: 29.4 days
 ```
 
 ## Quick start
@@ -162,7 +171,7 @@ This is an unofficial, community-built tool. It is not affiliated with, endorsed
 
 ## License
 
-[MIT](LICENSE) © [@AyalX](https://github.com/AyalX)
+[MIT](LICENSE) © [AyalX](https://github.com/AyalX)
 
 ---
 
